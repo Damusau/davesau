@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>David Musau | Credit Risk Policy & Fintech Product Leader</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #1a202c;
+            background-color: #f7fafc;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        header {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: white;
+            padding: 90px 0;
+            text-align: center;
+        }
+
+        .profile-img {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            border: 3px solid #38bdf8;
+            margin-bottom: 24px;
+            object-fit: cover;
+            display: inline-block;
+        }
+
+        h1 {
+            font-size: 2.8em;
+            font-weight: 700;
+            margin-bottom: 12px;
+            letter-spacing: -0.5px;
+        }
+
+        .subtitle {
+            font-size: 1.3em;
+            color: #94a3b8;
+            margin-bottom: 24px;
+            font-weight: 400;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+            flex-wrap: wrap;
+        }
+
+        .contact-item a {
+            color: #38bdf8;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        .contact-item a:hover {
+            color: #7dd3fc;
+        }
+
+        nav {
+            background: white;
+            padding: 18px 0;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            justify-content: center;
+            gap: 40px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #475569;
+            font-weight: 600;
+            transition: color 0.2s;
+        }
+
+        nav a:hover {
+            color: #0f172a;
+        }
+
+        section {
+            padding: 80px 0;
+        }
+
+        .bg-light {
+            background-color: #ffffff;
+            border-top: 1px solid #e2e8f0;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .section-title {
+            font-size: 2.2em;
+            margin-bottom: 40px;
+            color: #0f172a;
+            font-weight: 700;
+            position: relative;
+        }
+
+        .about-content {
+            font-size: 1.15em;
+            color: #334155;
+            max-width: 800px;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 24px;
+            margin-top: 20px;
+        }
+
+        .skill-category {
+            background: white;
+            padding: 32px;
+            border-radius: 8px;
+            border: 1px solid #e2e8f0;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+        }
+
+        .skill-category h3 {
+            color: #0f172a;
+            margin-bottom: 16px;
+            font-size: 1.3em;
+            border-bottom: 2px solid #38bdf8;
+            padding-bottom: 8px;
+        }
+
+        .skill-category ul {
+            list-style: none;
+        }
+
+        .skill-category li {
+            margin-bottom: 10px;
+            color: #475569;
+            display: flex;
+            align-items: center;
+        }
+
+        .skill-category li::before {
+            content: "•";
+            color: #38bdf8;
+            font-weight: bold;
+            display: inline-block;
+            width: 1em;
+            margin-left: -0.5em;
+        }
+
+        .portfolio-item {
+            background: white;
+            padding: 32px;
+            border-radius: 8px;
+            border: 1px solid #e2e8f0;
+            margin-bottom: 24px;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+        }
+
+        .portfolio-item h3 {
+            font-size: 1.4em;
+            color: #0f172a;
+            margin-bottom: 8px;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #f1f5f9;
+            color: #475569;
+            padding: 4px 12px;
+            border-radius: 4px;
+            font-size: 0.85em;
+            font-weight: 600;
+            margin-top: 12px;
+            margin-right: 8px;
+        }
+
+        footer {
+            background: #0f172a;
+            color: #94a3b8;
+            padding: 40px 0;
+            text-align: center;
+            font-size: 0.95em;
+            border-top: 1px solid #1e293b;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <!-- Replace placeholder URL with your real headshot link when ready -->
+            <img src="https://via.placeholder.com/140" alt="David Musau" class="profile-img">
+            <h1>David Musau</h1>
+            <div class="subtitle">Principal, Credit Risk Policy & Product Architecture</div>
+            <div class="contact-info">
+                <div class="contact-item"><a href="mailto:your.email@example.com">Email Professional</a></div>
+                <div class="contact-item"><a href="https://linkedin.com/in/yourprofile" target="_blank">LinkedIn</a></div>
+            </div>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container">
+            <ul>
+                <li><a href="#about">Executive Brief</a></li>
+                <li><a href="#expertise">Core Expertise</a></li>
+                <li><a href="#milestones">Key Initiatives</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title">Executive Brief</h2>
+            <div class="about-content">
+                <p>Over a decade of leadership at the intersection of credit risk strategy, alternative underwriting data, and financial technology. Specialized in architecting automated decisioning frameworks, robust risk governance policies, and optimized limit progression mechanics to scale retail and MSME digital lending across emerging markets.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="expertise" class="bg-light">
+        <div class="container">
+            <h2 class="section-title">Core Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Risk Governance & Strategy</h3>
+                    <ul>
+                        <li>Credit Policy Architecture</li>
+                        <li>Automated Underwriting Engine Logic</li>
+                        <li>Alternative Data Scoring Models</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Product & Portfolios</h3>
+                    <ul>
+                        <li>Behavioral Limit Graduation Flow Design</li>
+                        <li>Champion-Challenger Testing Frameworks</li>
+                        <li>Multi-Bank Regional Portfolio Supervision</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Technical Domain</h3>
+                    <ul>
+                        <li>Advanced Portfolio Data Extraction (SQL)</li>
+                        <li>Financial Modeling & Simulation (Excel)</li>
+                        <li>Agile Cross-Functional Delivery (Jira)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="milestones">
+        <div class="container">
+            <h2 class="section-title">Key Commercial Initiatives</h2>
+            
+            <div class="portfolio-item">
+                <h3>Multi-Bank Digital Lending Risk Optimization</h3>
+                <p>Designed and monitored unified risk and pricing frameworks scaled across multiple bank configurations. Standardized credit underwriting logic and portfolio review cadences, drastically tightening risk indicators over high-velocity horizons.</p>
+                <span class="tag">Portfolio Monitoring</span><span class="tag">Risk Strategy</span>
+            </div>
+
+            <div class="portfolio-item">
+                <h3>Behavioral Limit Progression & Product Graduation</h3>
+                <p>Developed dynamic structural logic transitioning qualified baseline loan customers to structured multi-month installment matrices. Designed simulation data patterns using complex tracking attributes to ensure sustainable limit exposure management.</p>
+                <span class="tag">Product Architecture</span><span class="tag">Excel Modeling</span>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 David Musau. Structured for clarity, hosted securely on GitHub.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
